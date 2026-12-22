@@ -122,7 +122,12 @@ export function Footer() {
 
             <span className="text-white/20 hidden sm:inline" aria-hidden="true">•</span>
 
-            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white/5 border border-white/10 hover:border-white/25 hover:bg-white/10 transition-all select-none">
+            <a
+              href="https://www.movya.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white/5 border border-white/10 hover:border-white/25 hover:bg-white/10 transition-all select-none cursor-pointer"
+            >
               <span className="text-[11px] text-white/60">Powered by:</span>
               <div className="relative w-4 h-4 rounded-full overflow-hidden shrink-0 ring-1 ring-white/30 bg-black flex items-center justify-center">
                 <Image
@@ -136,7 +141,7 @@ export function Footer() {
               <span className="font-heading font-bold text-xs tracking-wide text-white">
                 Movya
               </span>
-            </div>
+            </a>
           </div>
         </div>
       </div>
